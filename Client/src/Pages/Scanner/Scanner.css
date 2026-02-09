@@ -1,0 +1,127 @@
+.scanner_container h2{
+    background-color: cadetblue;
+    color: #fff;
+    text-align: center;
+    /* min-height: 100vh; */
+}
+
+.scanner_card{
+    /* margin: 20px auto; */
+    /* width: 500px; */
+        padding: 30px;
+    margin: 30px auto 50px;
+    border-radius: 20px;
+    border: 8px solid #05161A;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35),
+    inset -5px -5px 15px rgba(255, 255, 255, .1),
+    inset 5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.checkpoint_container h2{
+    text-align: center;
+    padding: 10px 0;
+}
+.checkpoint_wrap{
+    display: flex;
+    align-items: center;
+    background: rgb(244, 237, 237);
+    margin: 30px auto;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px rgb(248, 248, 248);
+}
+
+.check_box{
+    padding: 50px 0;
+}
+
+.barcode{
+    position: absolute;
+    margin: 0 20px;
+}
+
+.barcode video{
+    width: 230px;
+    /* background-color: red; */
+    border: 2px solid #b4a2a2;
+}
+
+.info_box{
+    width: 300px;
+    margin: 0 280px;
+    color: #000;
+    /* background-color: maroon; */
+}
+
+.info_text{
+    display: flex;
+    align-items: center;
+    text-transform: capitalize;
+    padding: 10px 0;
+    /* margin-left: 10px; */
+}
+
+.info_text h5{
+    font-size: 1rem;
+    font-family: 'Big Shoulders Stencil';
+    font-weight: 500;
+    letter-spacing: 2;
+}
+
+.info_text p{
+    margin-left: 10px;
+    /* color: #fff; */
+    font-size: 1.1rem;
+    font-weight: 900;
+    /* font-style: italic; */
+    font-family: Georgia, Times, 'Times New Roman', serif;
+}
+
+@media screen and (max-width: 768px) {
+    .checkpoint_wrap{
+        /* display: flex;
+        align-items: center; */
+        background: rgb(213, 73, 73);
+        margin: 30px auto;
+        width: 350px;
+        height: 280px;
+        /* border-radius: 20px;
+        box-shadow: 5px 5px 5px rgb(248, 248, 248); */
+    }
+
+    .barcode{
+        position: absolute;
+        margin-left: 10px;
+    }
+
+    .barcode video{
+        width: 120px;
+        /* background-color: red; */
+        border: 2px solid #b4a2a2;
+    }
+    
+    .info_box{
+        width: 250px;
+        margin-left: 150px;
+        color: #000;
+        /* background-color: maroon; */
+    }
+
+    .info_text h5{
+        font-size: .8rem;
+        font-family: 'Big Shoulders Stencil';
+        font-weight: 500;
+        letter-spacing: 2;
+    }
+    
+    .info_text p{
+        margin-left: 10px;
+        /* color: #fff; */
+        font-size: .9rem;
+        font-weight: 900;
+        /* font-style: italic; */
+        font-family: Georgia, Times, 'Times New Roman', serif;
+    }
+}

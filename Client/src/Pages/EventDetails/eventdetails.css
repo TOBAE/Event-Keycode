@@ -1,0 +1,199 @@
+.details_container{
+    color: #fff;
+    padding: 30px;
+    margin-bottom: 50px;
+}
+
+.details_container h2{
+    text-transform: uppercase;
+}
+
+.details_container button { 
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, .1);
+    color: #222;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35);
+    cursor: pointer;
+}
+
+.details_container .muted{ 
+    display: flex;
+    flex-wrap: wrap;
+    font-size:0.9rem; 
+    margin: 5px 0;
+}
+
+.muted span,
+.muted p{
+    margin: 5px 0;
+    text-transform: capitalize;
+}
+
+.muted h3{
+    font-size: .9rem;
+}
+.muted span{
+    margin-right: 15px;
+}
+
+.details_card{
+    padding: 30px;
+    margin: 30px auto 50px;
+    border-radius: 20px;
+    border: 8px solid #05161A;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35),
+    inset -5px -5px 15px rgba(255, 255, 255, .1),
+    inset 5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.form{
+    margin: 10px 0;
+}
+
+.form_row{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+}
+
+.dc_form input, 
+.form select, 
+.form textarea{
+    outline: none;
+    margin-right: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, .1);
+    color: #222;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.form_row textarea{
+    padding: 8px 5px;
+}
+
+.form button{
+    margin-top: 10px;
+}
+
+.card_ul{
+    background: #dedede; 
+    border-radius: 5px; 
+    text-decoration: none; 
+    list-style: none;
+    color: #222; 
+}
+
+.guest_row{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px 15px;
+    border-top: 2px solid;
+}
+
+.li_div{
+    padding-top: 5px;
+}
+
+.guest_details{
+    display: flex;
+    align-items: center;
+}
+
+.guest_details span{
+    margin-left: 5px;
+}
+
+.qrCodeImage{
+    padding-top: 5px;
+}
+
+.qrCodeImage button{
+    margin-right: 5px;
+    font-size: .8rem;
+}
+
+.qrCodeImage button a{
+    color: #222;
+}
+
+.qrCode .danger{
+    color: red;
+}
+
+
+@media screen and (max-width: 600px) {
+    .form_row{
+       display: block;
+    }
+
+    .form_row select{
+        width: 100%;
+        padding: 10px 5px;
+        margin-bottom: 10px;
+    }
+
+    .form_row textarea{
+        width: 100%;
+    }
+
+    .guest_row{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .qrCode{
+        margin: 0 auto;
+    }
+
+    .guest_details h3,
+    .guest_details span{
+        font-size: .8rem;
+    }
+
+}
+
+@media screen and (max-width: 375px) {
+    .details_container h2{
+        font-size: 1rem;
+    }
+
+    .details_container .muted{ 
+        font-size: .7rem; 
+    }
+
+    .details_card h3{
+        font-size: 1rem;
+    }
+
+    .dc_form input, 
+    .form select, 
+    .form textarea{
+        font-size: .6rem;    
+    }
+
+    .dc_form button{
+        font-size: .6rem;
+        padding:  8px;
+    }
+
+    .guest_details h3,
+    .guest_details span{
+        font-size: .5rem;
+    }
+
+    .qrCodeImage img{
+        width: 80px;
+    }
+
+    .qrCodeImage button,
+    .qrCode .danger{
+       font-size: .6rem;
+       padding: 5px 8px;
+
+    }
+}

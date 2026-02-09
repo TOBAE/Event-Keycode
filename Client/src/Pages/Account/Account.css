@@ -1,0 +1,184 @@
+.ce_container{
+    background: #05161A;
+    color: #fff;
+    height: 100vh;
+    padding: 30px;
+}
+
+.ce_wrapper{
+    width: 500px;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 20px;
+    border: 8px solid #05161A;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35),
+    inset -5px -5px 15px rgba(255, 255, 255, .1),
+    inset 5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.ce_wrapper h2{
+    padding-bottom: 20px;
+    border-bottom: 1px solid #fff;
+}
+
+.ce_form{
+    margin-top: 30px;
+}
+
+.ce_form input{
+    margin: 5px 0 25px;
+    border: 1px solid rgba(0, 0, 0, .1);
+    color: #222;
+    font-weight: 300;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.ce_row{
+    display: flex;
+    justify-content: space-between;
+}
+
+.ce_row_item{
+    margin-right: 5px;
+}
+
+.ce_row_item input{
+    height: 40px;
+}
+
+.ce_form button{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, .1);
+    color: #222;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+
+/* .account_container{
+  background: #f4f4f4;
+} */
+
+.account_card{
+  width: 350px;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 20px;
+  border: 8px solid #05161A;
+  box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+  5px 5px 15px rgba(0, 0, 0, .35),
+  inset -5px -5px 15px rgba(255, 255, 255, .1),
+  inset 5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.profile_section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile_img,
+.image_overlay,
+.image_upload_label{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.profile_img{
+  border: 1px solid #fff;
+}
+
+.hidden{
+  display: none;
+}
+
+.image_upload_label{
+  position: relative;
+  display: flex;
+  cursor: pointer;
+}
+
+.image_overlay{
+  position: relative;
+  font-size: .9rem;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.5);
+
+}
+
+.camera_icon{
+  position: absolute;
+  bottom: 5px;
+  right: 8px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.acc_group{
+  margin: 0 15px;
+}
+  
+.acc_label{
+  font-size: 0.9rem;
+  color: #fff;
+  display: block;
+  margin-bottom: 5px;
+}
+  
+.acc_field{
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.save_btn,
+.edit_btn{
+  display: block;
+  margin: 0 15px 5px auto;
+  padding: 5px 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px inset #ccc;
+  cursor: pointer;
+}
+
+.edit_btn:hover,
+.save_btn:hover,
+.logout_btn:hover {
+  background: #bbb5b5;
+}
+  
+.acc_form{
+  margin: 80px 0 10px;
+}
+  
+.log_box{
+  display: flex;
+  justify-content: center;
+  margin: 10px 0; 
+}
+
+.logout_btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  color: red;
+  font-size: .9rem;
+  border-radius: 5px;
+  margin: 10px 0;
+  border: 1px inset #ccc;
+}
+  
+.btn_icon {
+  margin-right: 5px;
+}
+  

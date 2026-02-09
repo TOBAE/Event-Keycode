@@ -1,0 +1,140 @@
+.auth_section{
+    min-height: 100vh;
+    padding: 25px;
+    background: #05161A;
+    color: #fff;
+    /* background: #294D61; */
+}
+
+.auth_container{
+    width: 370px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    border-radius: 20px;
+    border: 8px solid #05161A;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35),
+    inset -5px -5px 15px rgba(255, 255, 255, .1),
+    inset 5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.login_auth_container{
+    margin: 70px auto;
+}
+
+.auth_container .form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding:  15px 0;
+    gap: 25px;
+}
+
+.auth_container  h2{
+    color: #fff;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 500;
+    text-transform: capitalize;
+    letter-spacing: 0.1rem;
+}
+
+.signup input{
+    color: #fff;
+}
+
+.input_box{
+    position: relative;
+    width: 300px;
+    color: #fff;
+}
+
+.input_box input{
+    padding: 12px 10px 12px 20px;
+    /* border: none; */
+    width: 100%;
+    background: #05161A;
+    border: 1px solid rgba(0, 0, 0, .1);
+    color: #fff;
+    font-weight: 300;
+    border-radius: 5px;
+    font-size: .9rem;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35);
+    transition: .5s;
+    outline: none; 
+}
+
+.input_box label{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    left: 0;
+    top: 0;
+    padding: 12px 10px 12px 48px;
+    pointer-events: none;
+    font-size: .7rem;
+    font-weight: 300;
+    transition: .5s;
+    letter-spacing: .05rem;
+    color: #00dfc4;
+    /* color: rgba(255, 255, 255, .5);  */
+}
+
+.input_box input:focus~label,
+.input_box input:valid~label{
+    /* color: #00dfc4;
+    border: 1px solid #00dfc4;
+    background: #05161A;
+    border-radius: 10px;
+    padding: 0 8px;
+    transform: translateX(25px) translateY(-7px); */
+    font-size: .6rem;
+    letter-spacing: .1rem;
+    top: -27px;
+}
+
+.auth_container .form .input_box input:focus,
+.auth_container .form .input_box input:valid{
+    border: 1px solid #00dfc4;
+}
+
+.input_box .fa{
+    position: absolute;
+    left: 16px;
+    margin: 10px 5px;
+    width: 20px;
+    padding-right: 8px;
+    color: #00dfc4;
+    border-right: 1px solid #00dfc4;
+}
+
+.input_box input[type="submit"]{
+    background: #00dfc4;
+    color: #05161A;
+    padding: 10px 0;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35),
+    inset -5px -5px 15px rgba(255, 255, 255, .1),
+    inset 5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.auth_container .form p{
+    color: rgba(255, 255, 255, .5);
+    font-size: .75rem;
+    font-weight: 300;
+}
+
+.auth_container .form p .link{
+    color: #fff;
+    font-size: .75rem;
+    font-weight: 500;
+}
+
+/* .auth_container .form 
+.input_box input::placeholder{
+    font-size: .734rem;
+} */

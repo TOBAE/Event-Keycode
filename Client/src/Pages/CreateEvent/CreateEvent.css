@@ -1,0 +1,61 @@
+.ce_container{
+    background: #05161A;
+    color: #fff;
+    height: 100vh;
+    padding: 30px;
+}
+
+.ce_wrapper{
+    width: 500px;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 20px;
+    border: 8px solid #05161A;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35),
+    inset -5px -5px 15px rgba(255, 255, 255, .1),
+    inset 5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.ce_wrapper h2{
+    padding-bottom: 20px;
+    border-bottom: 1px solid #fff;
+}
+
+.ce_form{
+    margin-top: 30px;
+}
+
+.ce_form input{
+    margin: 5px 0 25px;
+    border: 1px solid rgba(0, 0, 0, .1);
+    color: #222;
+    font-weight: 300;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.ce_row{
+    display: flex;
+    justify-content: space-between;
+}
+
+.ce_row_item{
+    margin-right: 5px;
+}
+
+.ce_row_item input{
+    height: 40px;
+}
+
+.ce_form button{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, .1);
+    color: #222;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35);
+    cursor: pointer;
+}

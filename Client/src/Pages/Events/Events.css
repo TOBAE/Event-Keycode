@@ -1,0 +1,44 @@
+.event_row{
+    width: 500px;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 20px;
+    border: 8px solid #05161A;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35),
+    inset -5px -5px 15px rgba(255, 255, 255, .1),
+    inset 5px 5px 15px rgba(0, 0, 0, .35);
+}
+
+.event_container h2,
+.event_container .no_event{
+    padding-top: 20px;
+    color: #fff;
+    text-align: center;
+}
+
+.event_title{
+    color: #1e8fa9;
+    font-size: 1.3rem;
+}
+.event_details{
+    color: #dedede;
+}
+
+.row_actions{
+    margin: 15px 0;
+}    
+
+.row_actions .button{
+    font-size: .9rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 
+    5px 5px 15px rgba(0, 0, 0, .35);
+    cursor: pointer;
+}
+
+.danger{
+    margin-left: 20px;
+    color: red;
+}
